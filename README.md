@@ -6,7 +6,9 @@ Ten missions, eleven bosses, twenty maps, 100 aircraft and 55 weapons. It plays 
 
 ## Play
 
-Open `index.html` in a browser. It is one file, but it needs an internet connection because it loads Three.js 0.170.0 from jsDelivr.
+Play it at https://louisenda86.github.io/retrojet/
+
+To run your own copy, open `index.html` in a browser. It is one file, but it needs an internet connection because it loads Three.js 0.170.0 from jsDelivr.
 
 If the browser blocks modules on a local file, serve the folder instead:
 
