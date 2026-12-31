@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sky Vanguard 3D</title>
+<meta name="claude:search" content="A playable 3D arcade shooter in the browser with stealth: fly a warplane over cel-shaded islands, oceans, ports and cities while the enemy films every flight and adapts to your habits. Dive under radar, cut generators to kill searchlights, send current through water, burn their film depot, and fight eleven bosses that each break a rule. Ten missions, boss hunt, twenty maps, 100 aircraft and 55 weapons, seen through a VHS tape and CRT with blackletter and glass menus. Also known as a shoot 'em up, shmup or 1940s sci-fi flying game.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<style>
+/* Jacquard 24, Jersey 10 and Jersey 25: SIL Open Font Licence */
+@@FONTS@@
+:root{color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0;overflow:hidden;background:#130f1c;color:#fbf5e6;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:0;cursor:crosshair}
+#ui{position:fixed;inset:0;pointer-events:none}
+#ui button{position:absolute;margin:0;padding:0;border:0;background:none;pointer-events:auto;touch-action:manipulation;cursor:pointer}
+#ui button:focus{outline:0}#ui button:focus-visible{outline:2px solid #fbf5e6;outline-offset:-3px;box-shadow:0 0 0 2px #130f1c}
+#live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#boot{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:#130f1c;font:400 26px/1.3 "Jersey 10",ui-monospace,monospace;padding:24px}
+#boot b{display:block;font:400 clamp(56px,14vw,120px)/.8 "Jacquard 24",serif;color:#cfcbd6}
+body[data-s=on] #boot{display:none}
+</style>
+</head>
+<body data-s="boot">
+<canvas id="c" aria-label="Sky Vanguard 3D, game picture"></canvas>
+<nav id="ui" aria-label="Menu"></nav>
+<div id="live" role="status" aria-live="polite"></div>
+<div id="boot"><b>Sky Vanguard</b><span id="bt">Threading the tape</span></div>
+<script>
+/* shown only if the engine cannot load or WebGL is missing */
+addEventListener('error',function(e){var b=document.getElementById('bt');if(document.body.dataset.s==='boot'&&b)b.textContent='The 3D picture could not start. Reload to try again.';(window.__err=window.__err||[]).push(String(e.message||(e.target&&(e.target.src||e.target.href))||e))},true);
+addEventListener('unhandledrejection',function(e){(window.__err=window.__err||[]).push(String(e.reason))});
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<!--MODULES-->
+</body>
+</html>
